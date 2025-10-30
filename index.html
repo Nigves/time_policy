@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zaman Hesaplayıcı - Gizlilik Politikası</title>
+  <style>
+    :root{
+      --bg:#0f1724; /* dark navy */
+      --card:#0b1220;
+      --muted:#94a3b8;
+      --primary:#60a5fa;
+      --accent:#7dd3fc;
+      --surface:#0b1220;
+      color-scheme: light dark;
+    }
+    html,body{height:100%;margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background:linear-gradient(180deg,var(--bg),#071021);color:#e6eef8}
+    .container{max-width:900px;margin:40px auto;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--accent));display:flex;align-items:center;justify-content:center;font-weight:700;color:#04263b}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:6px 0 18px;color:var(--muted)}
+    h2{color:#dbeafe;margin-top:20px}
+    section p{line-height:1.6;color:#cfe6ff}
+    ul{line-height:1.6}
+    .muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr;gap:16px}
+    .card{background:rgba(255,255,255,0.02);padding:16px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    footer{margin-top:24px;text-align:center;color:var(--muted);font-size:13px}
+    a.btn{display:inline-block;padding:10px 14px;border-radius:8px;background:linear-gradient(90deg,var(--primary),var(--accent));color:#04263b;text-decoration:none;font-weight:600}
+    @media (max-width:640px){.container{margin:20px;padding:18px}.logo{width:48px;height:48px}}
+    /* print */
+    @media print{body{background:white;color:black} .container{box-shadow:none;border:none;background:transparent} a.btn{display:none}}
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <header>
+      <div class="logo">ZH</div>
+      <div>
+        <h1>Zaman Hesaplayıcı — Gizlilik Politikası</h1>
+        <p class="lead">Bu sayfa, Chrome uzantısı <strong>Zaman Hesaplayıcı</strong> için gizlilik uygulamalarını açık, anlaşılır bir dille açıklar.</p>
+      </div>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <h2>1. Genel</h2>
+        <p>Gizliliğinize önem veriyoruz. Bu uzantı yalnızca temel çalışma amacı doğrultusunda gerekli verileri <strong>tarayıcı üzerinde yerel olarak</strong> saklar ve başka hiçbir yere göndermez.</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Toplanan Veriler</h2>
+        <p>Uygulama yalnızca aşağıdaki bilgileri toplar ve saklar:</p>
+        <ul>
+          <li>Hesaplanan zaman verileri (ör. "14:30 + 1 saat = 15:30").</li>
+          <li>Kullanıcının eklediği kısa notlar ve etiketler.</li>
+        </ul>
+        <p class="muted">Bu veriler; Chrome Storage veya localStorage gibi tarayıcı depolama alanlarında tutulur.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. Verilerin Kullanım Amacı</h2>
+        <p>Saklanan veriler sadece şu amaçlarla kullanılır:</p>
+        <ul>
+          <li>Uzantı içinde hesaplanan zamanların ve notların görüntülenmesi.</li>
+          <li>Kullanıcının daha önce kaydettiği verilere hızlı erişim sağlanması.</li>
+        </ul>
+        <p class="muted">Veriler hiçbir şekilde analiz edilmez, profil çıkarımı yapılmaz veya reklam amacıyla kullanılmaz.</p>
+      </div>
+
+      <div class="card">
+        <h2>4. Veri Paylaşımı</h2>
+        <p>Uzantı aşağıdakileri yapmaz:</p>
+        <ul>
+          <li>Verileri üçüncü taraflarla paylaşmaz.</li>
+          <li>Verileri herhangi bir sunucuya göndermez.</li>
+          <li>Üçüncü taraf izleme, reklam veya analiz hizmetleri içermez.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>5. Veri Güvenliği</h2>
+        <p>Veriler yalnızca kullanıcı cihazında tutulduğu için uzantı, veri güvenliği için merkezi sunucu iletişimi gerektirmez. Yine de kullanıcıların cihazlarında güncel tarayıcı sürümü kullanmaları ve cihaz erişim kontrollerini sağlamaları önerilir.</p>
+      </div>
+
+      <div class="card">
+        <h2>6. Verilerin Silinmesi</h2>
+        <p>Kullanıcı istediği zaman tarayıcı ayarlarından site verilerini ve uzantı verilerini temizleyerek tüm kayıtları silebilir. Ayrıca uzantıyı Chrome'dan kaldırmak da depolanan verilerin temizlenmesine yol açar.</p>
+      </div>
+
+      <div class="card">
+        <h2>7. Çerezler ve İzleme</h2>
+        <p>Bu uzantı çerez veya takip teknolojileri kullanmaz. Kullanıcı etkinlikleri izlenmez.</p>
+      </div>
+
+      <div class="card">
+        <h2>8. Üçüncü Taraf Bağlantıları</h2>
+        <p>Gizlilik politikası metninde veya uygulama içinde üçüncü taraf bağlantıları bulunuyorsa, bu bağlantılar yalnızca kullanıcının isteği üzerine açılır ve bu bağlantılara tıklanması durumunda dış sitelerin gizlilik uygulamaları geçerli olur.</p>
+      </div>
+
+      <div class="card">
+        <h2>9. Politika Güncellemeleri</h2>
+        <p>Bu politika zaman zaman güncellenebilir. Önemli değişiklikler olması halinde güncellenmiş politika bu sayfada yayınlanır. Son güncelleme tarihi: <strong>30 Ekim 2025</strong>.</p>
+      </div>
+
+      <div class="card">
+        <h2>10. İletişim</h2>
+        <p>Gizlilikle ilgili sorularınız veya talepleriniz için lütfen şu adrese e-posta gönderin:</p>
+        <p><a class="btn" href="mailto:svgonb@gmail.com">svgonb@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      © 2025 Zaman Hesaplayıcı. Tüm hakları saklıdır.
+    </footer>
+  </main>
+</body>
+</html>
